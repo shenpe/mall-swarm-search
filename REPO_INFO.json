@@ -1,0 +1,19 @@
+{
+  "name": "mall-swarm-search",
+  "system": "mall-swarm",
+  "role": "SERVICE",
+  "description": "商品搜索服务：基于 Elasticsearch 的商品检索与索引维护。",
+  "techStack": "Java 17 / Spring Boot 3.5.14 / Spring Cloud Alibaba / Elasticsearch / MyBatis / Nacos",
+  "isEntry": false,
+  "allowAgentModify": true,
+  "buildCommand": "mvn -q -DskipTests package",
+  "testCommand": "mvn -q test",
+  "dependsOn": [
+    "mall-swarm-mbg"
+  ],
+  "modules": [
+    "mall-search"
+  ],
+  "language": "Java",
+  "port": 8081
+}
